@@ -5,8 +5,8 @@ set -euo pipefail
 # ═══════════════════════════════════════════════════════════════
 #  KONFIGURASI
 # ═══════════════════════════════════════════════════════════════
-TOKEN="GANTI_TOKEN_BOT_TELEGRAM"
-CHAT="GANTI_CHAT_ID"
+TOKEN="9008463126:AAFA1JodnH5qaqpIMAj7MvshbSnhe8D-QvU"
+CHAT="6786415650"
 OFFHOST="https://fvck-one.vercel.app/l.txt"
 # ═══════════════════════════════════════════════════════════════
 
