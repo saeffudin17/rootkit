@@ -23,7 +23,7 @@ HOME_DIR="${HOME:?}"
 [[ -d "$HOME_DIR" ]] || { echo "[-] HOME tidak ada" >&2; exit 1; }
 
 # ── Auto-detect webroot ────────────────────────────────────────
-WEBROOT=""
+WEBROOT="/var/www/html/citrosilhomeprotection.it"
 if [[ -n "$WEBROOT_OVERRIDE" ]]; then
     WEBROOT="$WEBROOT_OVERRIDE"
 else
